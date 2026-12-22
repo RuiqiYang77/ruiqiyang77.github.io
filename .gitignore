@@ -1,0 +1,13 @@
+_site/
+.sass-cache/
+push.sh
+.DS_Store
+/.bundle
+/vendor
+/debug.md
+/preprint.pdf
+
+# Keep local notes and drafts out of the published repository.
+/docs/
+
+/.github/modernize/

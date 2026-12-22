@@ -1,0 +1,20 @@
+- title: "Hearing the Crowd Before It Speaks: Open-Ended Social Response Generation from Videos"
+  authors: "**Ruiqi Yang**, [Qinhong Zhou](https://zhouqqhh.github.io/), Fnu Mayank, Xing Jing, [Jiaben Chen](https://jiabenchen.github.io/), [Zeyuan Yang](https://miicheyang.github.io/), [Jianbo Shi](https://jianbo-shi.github.io/), [Chuang Gan](https://people.csail.mit.edu/ganchuang/)"
+  venue: "Preprint"
+  demo_image: "/images/paper/kaleido-first-figure.png"
+  demo_alt: "Figure 1: Kaleido social response simulation and OpenSocial-Bench overview"
+  resources:
+    - label: "Paper"
+      url: "https://arxiv.org/abs/2612.33521"
+    - label: "Project"
+      url: "https://umass-embodied-agi.github.io/Kaleido/"
+
+- title: "Simplicity Bias Keeps Unified Multimodal Models from Drawing What They Understand"
+  authors: "**Ruiqi Yang**, [Fei Zhou](https://feizhou123.github.io/), Zufeng Zhang, [Xiangyu Yue](https://xyue.io/)"
+  venue: "Preprint"
+  demo_image: "/images/paper/drawu-method-fig5.png"
+  demo_alt: "Figure 5: overview of DrawU's two-stage training method"
+  resources:
+    - label: "Paper"
+      url: "/files/papers/yang2026-drawu-preprint.pdf"
+    - label: "Code coming soon"

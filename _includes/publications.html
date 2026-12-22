@@ -1,0 +1,36 @@
+<div class="publications">
+  {% for publication in site.data.publications %}
+  <article class="publication">
+    <div class="publication__media">
+      <div class="publication__preview">
+        {% if publication.demo_image and publication.demo_image != empty %}
+        <img src="{{ publication.demo_image | relative_url | escape }}" alt="{{ publication.demo_alt | default: publication.title | escape }}" loading="lazy">
+        {% else %}
+        <div class="publication__placeholder" role="img" aria-label="Demo preview coming soon">Demo preview coming soon</div>
+        {% endif %}
+      </div>
+    </div>
+    <div class="publication__details">
+      <h2 class="publication__title">{{ publication.title | escape }}</h2>
+      <div class="publication__authors">{{ publication.authors | markdownify }}</div>
+      <p class="publication__venue">{{ publication.venue | escape }}</p>
+      {% if publication.note and publication.note != empty %}
+      <p class="publication__note">{{ publication.note | escape }}</p>
+      {% endif %}
+      {% if publication.resources and publication.resources != empty %}
+        <div class="publication__resources" aria-label="Publication resources">
+          {% for resource in publication.resources %}
+            {% if resource.url and resource.url != empty %}
+            <a class="publication__resource" href="{{ resource.url | relative_url | escape }}">{{ resource.label | escape }}</a>
+            {% elsif resource.pending %}
+            <span class="publication__resource">{{ resource.label | escape }}</span>
+            {% else %}
+            <span class="publication__resource publication__resource--unavailable">{{ resource.label | escape }}</span>
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</div>
